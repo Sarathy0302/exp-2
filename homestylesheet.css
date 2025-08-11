@@ -1,0 +1,78 @@
+H3 {
+color: rgb(116, 219, 116);
+font-family: algerian;
+position: absolute;
+right: 130px;
+top: 320px;
+}
+Aside P {
+text-align: center;
+background-color: rgb(23, 90, 145);
+color: white;
+font-size: 15px;
+}
+body {
+background-color: #521fdd;
+background-image: url('background.gif');
+background-repeat: repeat-x;
+}
+details {
+color: rgb(74, 214, 74);
+font-family: algerian;
+font-size: 15px;
+}
+H1 {
+font-family: algerian;
+color: rgb(119, 194, 50);
+font-size: 20px;
+position: absolute;
+top: 0px;
+right: 50px; }
+Article P {
+color: black;
+font-size: 15px;
+font-family: arial;
+width: 550px; }
+H5 {
+font-family: arial;
+color: white;
+font-size: 16px;
+float:right; }
+H2 {
+color: rgb(207, 186, 68);
+font-family: algerian;
+position: relative;
+top: 0px;
+right: 0px;
+left: 500px; }
+details UL {
+color: #ebac24;
+font-size: 15px;
+}
+H4 {
+color: rgb(160, 13, 86);
+font-family: algerian; }
+video {
+position: absolute;
+right: 50px;
+top: 380px;
+}#mainDivContainer H4 {
+color: rgb(50, 17, 194);
+font-size: 24px;
+}
+.auto-style1 {
+color: #FFFFFF;
+font-style: italic;
+}
+#callus {
+height: 80px;
+width: 50px;
+float:right;
+}
+NAV a:hover{
+color: rgb(128, 98, 103);
+}
+NAV A{
+display: inline;
+text-decoration: none;
+color:white;}
